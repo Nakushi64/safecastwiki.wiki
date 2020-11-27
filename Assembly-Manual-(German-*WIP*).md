@@ -1,8 +1,8 @@
 <a name="top"></a>
-##  bGeigie Nano Assembly Manual v.7.1 
-**(major revision August 2018; minor corrections Feb 2019)**
+##  bGeigie Nano Montageanleitung v.7.1 
+**(weitläufig überarbeitet im August 2018; kleine Korrekturen im Februar 2019)**
 
-**For main board version 1.1r5a**
+**Für die Hauptplatinenversion 1.1r5a**
 
 <p align="center">
 <img width="90%" src="https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg">
