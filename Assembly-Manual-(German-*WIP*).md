@@ -8,7 +8,7 @@
 <img width="90%" src="https://raw.githubusercontent.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/064-NanoUpright1000px.jpg">
 </p>
 
-# Table of Contents
+# Inhalt
 F: [FRONT MATERIAL](#front-material)
 >F1. [Introduction](#introduction)  
 >F2. [Changes since last version](#changes-since-last-version)  
