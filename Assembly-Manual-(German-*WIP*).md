@@ -10,13 +10,13 @@
 
 # Inhalt
 F: [FRONT MATERIAL](#front-material)
->F1. [Introduction](#introduction)  
->F2. [Changes since last version](#changes-since-last-version)  
->F3. [Before You Start](#before-you-start)  
->>F3.1. [Warnings](#warnings)  
->>F3.2. [Tools You'll Need](#tools-youll-need)  
+>F1. [Einleitung](#introduction)  
+>F2. [Veränderungen seit der letzten Version](#changes-since-last-version)  
+>F3. [Vor dem Start](#before-you-start)  
+>>F3.1. [Warnhinweise](#warnings)  
+>>F3.2. [Benötigtes Werkzeug](#tools-youll-need)  
 >
->F4. [Sort and Check Parts](#sort-and-check-parts) 
+>F4. [Sortieren und überprüfen der Teile](#sort-and-check-parts) 
  
 &nbsp;  
 1.&nbsp;[Main Board (PCB)](#main-board-pcb)
