@@ -88,7 +88,7 @@ Diese Version der Anleitung enthält Veränderungen für die Hauptplatinenversio
 Rückseite der Hauptplatine mit der hervorgehobenen Versionsnummer.
 </p>
 
-Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen. Die Anordnung der jeweiligen Arbeitsschritten wurde jedoch verändert und nach unseren bisherigen Erfahrungen mit dem Lehrvorgang angepasst. Zusätzlich sollte den Komponenten, die sich geringfügig von denen des ursprünglichen bGeigie Nano Sets unterscheiden, besondere Beachtung geschenkt werden.
+Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen. Die Anordnung der jeweiligen Arbeitsschritte wurde jedoch verändert und nach unseren bisherigen Erfahrungen mit dem Lehrvorgang angepasst. Zusätzlich sollte den Komponenten, die sich geringfügig von denen des ursprünglichen bGeigie Nano Sets unterscheiden, besondere Beachtung geschenkt werden.
 
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
