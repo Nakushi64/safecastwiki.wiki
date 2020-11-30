@@ -16,7 +16,7 @@ F: [FRONTMATERIAL](#front-material)
 >>F3.1. [Warnhinweise](#warnings)  
 >>F3.2. [Benötigtes Werkzeug](#tools-youll-need)  
 >
->F4. [Sortieren und überprüfen der Teile](#sort-and-check-parts) 
+>F4. [Sortieren und Überprüfen der Teile](#sort-and-check-parts) 
  
 &nbsp;  
 1.&nbsp;[Die Hauptplatine](#main-board-pcb)
@@ -96,41 +96,41 @@ Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen.
 ### Vor dem Start: 
 Beachten Sie, dass der LND_7317 Pancake-Sensor sehr empfindlich ist. Er hat ein dünnes Glimmermaterial auf der einen Seite, das in der Innenseite einen Unterdruck enthält. Das Glimmermaterial zerreißt sehr schnell. Sollte dies geschehen, wird das Zählrohr irreparabel beschädigt. Wir empfehlen den Pancake-Sensor solange in der Verpackung lassen bis Sie bereit sind ihn anzubringen.
 
-WICHTIG: Bei einigen bGeigie Nano Sets ist bereits ein schützender Maschensieb angebracht. Überprüfen Sie nun den Sensor in Ihrem Set bevor Sie loslegen. Ist der Maschensiebschutz nicht bereits angebracht, folgen Sie zunächst den Anweisungen in [Sektion 2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment) bevor Sie fortfahren.
+WICHTIG: Bei einigen bGeigie Nano Sets ist bereits ein schützender Maschensieb angebracht. Überprüfen Sie nun den Sensor in Ihrem Set bevor Sie loslegen. Ist der Maschensiebschutz nocht nicht angebracht, folgen Sie zunächst den Anweisungen in [Sektion 2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment) bevor Sie fortfahren.
 
-As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start.
+Wie bei jedem Projekt nehmen Sie sich die Zeit, die nötigen Werkzeuge zurechtzulegen, Platz zu schaffen, die Anleitung zu lesen und Ablenkungen abzuschalten ehe Sie loslegen. 
  
 <a name="warnings"></a>
-## F3.1 Warnings 
-- The temperature of the soldering iron should be about 200-350 degrees Celsius (400-650 degrees Fahrenheit). 
-- Smoke from solder is dangerous for your health, so work in a well-ventilated area. 
-- Wear safety glasses when cutting off leads. 
-- Do not puncture the Li-Po battery. 
-- Be gentle with the kit. Some of the components are fragile. For example, it's possible to inadvertently break the wire leads from the battery. 
+## F3.1 Warnhinweise 
+- Die Temperatur des Lötkolbens sollte ca. 200-350°C betragen. (400-650° Fahrenheit). 
+- Rauch vom Lötdraht ist eine Gefahr für Ihre Gesundheit, also sorgen Sie für eine gute Lüftung. 
+- Tragen Sie eine Sicherheitsbrille, wenn Sie Drähte abschneiden. 
+- Durchstechen Sie nicht den Li-Po Akku. 
+- Gehen Sie mit dem Set vorsichtig um. Einige Komponenten sind leicht zu beschädigen. Z.B. is es möglich versehentlich die Leiterkabel des Akkus zu zerbrechen.
 <a name="tools-youll-need"></a>
-## F3.2 Tools You'll Need 
-* Soldering iron or gun
-* Solder (60/40)
-* Screwdriver (small Phillips-head/plus)
-* Needle-nosed pliers
-* Nippers (for cutting component leads)
+## F3.2 Benötigtes Werkzeug
+* Lötkolben oder -pistole
+* Lötdraht (60/40)
+* Schraubendreher (kleiner Phillips-Kreuzschlitz)
+* Nadelzange
+* Kneifzange (zum Schneiden der Komponentendrähte)
 
-The following may be necessary for addition:
-*Clear acrylic nail polish (aka "nail top coat," without glitter) — To use as adhesive for attaching the protective screen to the sensor if necessary (see step  [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment))
+Folgendes könnte zusätzlich nötig sein:
+*Durchsichtiger Acryl Nagellack — Als Klebstoff, um das Schutzmaterial and den Sensor anzubringen, falls nötig.(s. Schritt  [2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment))
 
 ___
 
 [[https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/assembly.jpg]]
 
 <a name="sort-and-check-parts"></a>
-## F4 Sort and Check Parts  
+## F4 Sortieren und Überprüfen der Teile
 
-The parts come in several smaller bags. 
+Die Teile werden in mehreren kleinen Tüten geliefert. 
 
-— Identify, count, and check the parts against the Parts List wiki page at [https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List)
-— You can also check them against the placement diagrams in this manual and relevant photos.
-— If parts are missing or damaged, please contact us at info@safecast.org.[link]
-— Carefully open the sensor box and check to see if the protective screen is attached. If not, go to [2.2.1 Sensor Screen Attachment](#sensor-screen-attachment).
+— Überprüfen, zählen, und vergleichen Sie die Teile mit der Teileliste auf der Wikiseite: [https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List](https://github.com/Safecast/bGeigieNanoKit/wiki/Parts-List)
+— Sie können die Teile auch mit den Abbildungen und den relevanten Fotos in dieser Anleitung vergleichen.
+— Falls Teile fehlen oder beschädigt sind, kontaktieren Sie uns bitte unter info@safecast.org.[link]
+— Öffnen Sie die Verpackung des Sensors vorsichtig und überprüfen Sie, ob das Schutzmaterial bereits angebracht ist. Falls nicht, gehen Sie zu [2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment).
 
 ***  
 ***
