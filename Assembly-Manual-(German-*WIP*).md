@@ -948,14 +948,14 @@ Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care
 
 <a name="sensor-screen-attachment"></a>
 ### 2.2.1 Sensor Screen Attachment  
-
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/gd0d12riTGM/0.jpg)](http://www.youtube.com/watch?v=gd0d12riTGM "Video Title")<br>
 ![Rename photo](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg)
 
 <b>NOTE</b>: This step is only necessary in cases where the sensor provided in the kit does not alreayd have the screen mesh attached.  
 The copper mesh cover should be attached to the pancake sensor so that it protects the membrane. We've found that a thin coat of clear acrylic nail polish carefully applied to the edge of the mesh works well as an adhesive. It can also easily be removed later if needed by using nail polish remover. 
 
 Use clear nail polish or "nail top coat," without glitter or other anything like that in it. Only a thin coat is needed. You should apply it to the edge of the mesh because it's easier to handle than the sensor. Carefully position it on the sensor as shown in the photo, and press down on it lightly with your finger for a minute or so until the polish starts to set. Let it dry for about 5 minutes. 
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/gd0d12riTGM/0.jpg)](http://www.youtube.com/watch?v=gd0d12riTGM "Video Title")<br>
 
 ***
 
