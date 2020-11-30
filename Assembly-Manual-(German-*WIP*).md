@@ -949,6 +949,7 @@ Caption: The tubing can be shrunk using a heat gun or a lighter. Either way care
 <a name="sensor-screen-attachment"></a>
 ### 2.2.1 Sensor Screen Attachment  
 
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/gd0d12riTGM/0.jpg)](http://www.youtube.com/watch?v=gd0d12riTGM "Video Title")<br>
 ![Rename photo](https://raw.github.com/Safecast/bGeigieNanoKit/master/nano%20manual%20named%20pics/nailpolishtrick.jpg)
 
 <b>NOTE</b>: This step is only necessary in cases where the sensor provided in the kit does not alreayd have the screen mesh attached.  
