@@ -78,8 +78,8 @@ Das bGeigie nano Set ist erhältlich bei [kithub.cc](https://shop.kithub.cc/prod
 
 
 <a name="changes-since-last-version"></a>
-## F2 Changes since last version 
-This version of the manual reflects changes appropriate for Nano main board version 1.1r5a. The version number of the board is printed on the reverse side. 
+## F2 Veränderungen seit der letzten Version
+Diese Version der Anleitung enthält Veränderungen für die Hauptplatinenversion 1.1r5a. Die Versionsnummer der Platine ist auf der Rückseite aufgedruckt.
 
 <p align="center">
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverseAnnotated1000px%5Bnew%5D.jpg">
