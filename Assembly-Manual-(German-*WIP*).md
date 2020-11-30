@@ -70,7 +70,7 @@ F: [FRONTMATERIAL](#front-material)
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/gd0d12riTGM/0.jpg)](http://www.youtube.com/watch?v=gd0d12riTGM "Video Title")<br>
 Diese Anleitung bietet Ihnen Anweisungen für das [mobile Strahlungsmessgerät Safecast bGeigie Nano](http://blog.safecast.org/bgeigie-nano/). Wir sind froh darüber, diesen hochleistungsfähigen Geigerzähler mit GPS-Aufzeichnung und Speicher anbieten zu können, das von hunderten Safecast Freiwilligen entwickelt und einsatzerprobt wurde und die bürgerlich-wissenschaftliche Strahlungsmessung revolutioniert hat.
 
-Dieses Set eignet sich hervorragend für das Lernen vom selbständigem Montieren. Abhängig von Ihren Fähigkeiten und Erfahrungen mit Elektrotechnik kann der Aufbau insgesamt um die 3-4 Stunden dauern. Anfänger sollten sich ungefähr 8 Stunden Zeit einplanen.
+Dieses Set eignet sich hervorragend für das Lernen vom selbständigem Montieren. Abhängig von Ihren Fähigkeiten und Erfahrungen mit Elektrotechnik kann der Aufbau um die 3-4 Stunden dauern. Anfänger sollten sich ungefähr 8 Stunden Zeit einplanen.
 
 For Nano Support: catch-all landing page [[http://nano.safecast.org/]]; these community-edited [[nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; the links on the home page of Safecast website http://blog.safecast.org/;  the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Contact info@safecast.org. 
 
