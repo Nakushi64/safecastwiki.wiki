@@ -72,9 +72,9 @@ Diese Anleitung bietet Ihnen Anweisungen für das [mobile Strahlungsmessgerät S
 
 Dieses Set eignet sich hervorragend für das Lernen vom selbständigem Montieren. Abhängig von Ihren Fähigkeiten und Erfahrungen mit Elektrotechnik kann der Aufbau um die 3-4 Stunden dauern. Anfänger sollten sich ungefähr 8 Stunden Zeit einplanen.
 
-For Nano Support: catch-all landing page [[http://nano.safecast.org/]]; these community-edited [[nano wiki pages|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; the links on the home page of Safecast website http://blog.safecast.org/;  the [[Safecast Devices Discussions and Support group|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Contact info@safecast.org. 
+Für Hilfe mit dem Nano: allgemeine Landingpage [[http://nano.safecast.org/]]; von der Community bearbeitete [[nano Wikiseiten|https://github.com/Safecast/bGeigieNanoKit/wiki/_pages]]; die Links auf der Homepage der Safecast Website http://blog.safecast.org/;  die [[Safecast Gerätediskussions- und Hilfegruppe|https://groups.google.com/forum/?hl=en#!forum/safecast-devices]]. Kontakt info@safecast.org. 
 
-You can purchase a bGeigie nano kit at [kithub.cc](https://shop.kithub.cc/products/safecast-bgeigie-nano).
+Das bGeigie nano Set ist erhältlich bei [kithub.cc](https://shop.kithub.cc/products/safecast-bgeigie-nano).
 
 
 <a name="changes-since-last-version"></a>
