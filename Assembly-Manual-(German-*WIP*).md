@@ -93,10 +93,10 @@ Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen.
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
 <a name="before-you-start"></a>
-### Before You Start: 
-Note that the LND_7317 pancake sensor is very delicate. It has a thin mica covering on one face, inside of which there is a partial vacuum. The mica is easily punctured. Should this occur, it will damage the tube irreparably. We recommend that you leave the pancake sensor in the box until you're ready to attach it. 
+### Vor dem Start: 
+Beachten Sie, dass der LND_7317 Pancake-Sensor sehr empfindlich ist. Er hat ein dünnes Glimmermaterial auf der einen Seite, das in der Innenseite einen Unterdruck enthält. Das Glimmermaterial zerreißt sehr schnell. Sollte dies geschehen, wird das Zählrohr irreparabel beschädigt. Wir empfehlen den Pancake-Sensor solange in der Verpackung lassen bis Sie bereit sind ihn anzubringen.
 
-IMPORTANT: Some bGeigie Nano kits are provided with a protective mesh screen already attached. Check the sensor in your kit now before you begin building. If the protective mesh screen has not yet been attached, please complete [section 2.2.1 Sensor Screen Attachment](#sensor-screen-attachment) below before continuing.
+WICHTIG: Bei einigen bGeigie Nano Sets ist bereits ein schützender Maschensieb angebracht. Überprüfen Sie nun den Sensor in Ihrem Set bevor Sie loslegen. Ist der Maschensiebschutz nicht bereits angebracht, folgen Sie zunächst den Anweisungen in [Sektion 2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment) bevor Sie fortfahren.
 
 As with any project, take the time to prepare by gathering the necessary tools, clearing space, reading the manual, and turning off distractions before you start.
  
