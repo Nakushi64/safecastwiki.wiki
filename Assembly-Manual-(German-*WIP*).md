@@ -41,34 +41,34 @@ F: [FRONTMATERIAL](#front-material)
 2.&nbsp;[Mittelplatte](#middle-plate)
 >2.1. [iRover](#irover)  
 >2.2. [Sensor](#sensor)  
->>2.2.1 [Sensor Screen Attachment](#sensor-screen-attachment)  
+>>2.2.1 [Befestigung der Sensorabdeckung](#sensor-screen-attachment)  
 >   
->2.3. [Bottom Plate](#bottom-plate)  
+>2.3. [Unterplatte](#bottom-plate)  
 
 &nbsp;    
-3.&nbsp;[Pelican Case](#pelican-case)  
+3.&nbsp;[Pelican Hülle](#pelican-case)  
 &nbsp;  
 
-4.&nbsp;[Additional Tests](#additional-tests)  
->4.1. [Counter Function](#counter-function)  
->4.2. [SD Card](#sd-card)  
->4.3. [GPS Lock](#gps-lock)  
->4.4. [Battery](#battery)  
+4.&nbsp;[Weitere Tests](#additional-tests)  
+>4.1. [Zählerfunktion](#counter-function)  
+>4.2. [SD-Karte](#sd-card)  
+>4.3. [GPS-Verbindung](#gps-lock)  
+>4.4. [Akku](#battery)  
 
 &nbsp;  
-5.&nbsp;[Mounting and Use](#mounting-and-use)  
+5.&nbsp;[Befestigung und Nutzung](#mounting-and-use)  
 &nbsp;  
-6.&nbsp;[Notes](#notes)  
+6.&nbsp;[Anmerkungen](#notes)  
 
 ----- 
 
 <a name="front-material"></a>
-# F: FRONT MATERIAL 
+# F: FRONTMATERIAL 
 
 <a name="introduction"></a>
-## F1 Introduction
+## F1 Einleitung
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/gd0d12riTGM/0.jpg)](http://www.youtube.com/watch?v=gd0d12riTGM "Video Title")<br>
-This manual provides instructions for assembling the [Safecast bGeigie Nano Mobile Radiation Monitoring Device](http://blog.safecast.org/bgeigie-nano/). We're happy to be able to provide this high-performance Geiger counter with GPS logging and memory, which has been developed and field-tested by hundreds of Safecast volunteers and has revolutionized citizen-science-based radiation surveys. 
+Diese Anleitung bietet Ihnen Anweisungen für das [mobile Strahlungsmessgerät Safecast bGeigie Nano](http://blog.safecast.org/bgeigie-nano/). Wir sind froh darüber, diesen hochleistungsfähigen Geigerzähler mit GPS-Aufzeichnung und Speicher anbieten zu können, das von hunderten Safecast Freiwilligen entwickelt und einsatzerprobt wurde und die bürgerlich-wissenschaftliche Strahlungsmessung revolutioniert hat.
 
 The kit is an excellent tool for DIY learning. Assembly can take as little as 3-4 hours, depending on your level of skill and experience with electronics. Beginners should allow approximately eight hours.  
 
