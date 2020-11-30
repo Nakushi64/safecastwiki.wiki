@@ -96,7 +96,7 @@ Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen.
 ### Vor dem Start: 
 Beachten Sie, dass der LND_7317 Pancake-Sensor sehr empfindlich ist. Er hat ein dünnes Glimmermaterial auf der einen Seite, das in der Innenseite einen Unterdruck enthält. Das Glimmermaterial zerreißt sehr schnell. Sollte dies geschehen, wird das Zählrohr irreparabel beschädigt. Wir empfehlen den Pancake-Sensor solange in der Verpackung lassen bis Sie bereit sind ihn anzubringen.
 
-WICHTIG: Bei einigen bGeigie Nano Sets ist bereits ein schützender Maschensieb angebracht. Überprüfen Sie nun den Sensor in Ihrem Set bevor Sie loslegen. Ist der Maschensiebschutz nocht nicht angebracht, folgen Sie zunächst den Anweisungen in [Sektion 2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment) bevor Sie fortfahren.
+WICHTIG: Bei einigen bGeigie Nano Sets ist bereits ein schützender Maschensieb angebracht. Überprüfen Sie nun den Sensor in Ihrem Set bevor Sie loslegen. Ist der Maschensiebschutz noch nicht angebracht, folgen Sie zunächst den Anweisungen in [Sektion 2.2.1 Befestigung der Sensorabdeckung](#sensor-screen-attachment) bevor Sie fortfahren.
 
 Wie bei jedem Projekt nehmen Sie sich die Zeit, die nötigen Werkzeuge zurechtzulegen, Platz zu schaffen, die Anleitung zu lesen und Ablenkungen abzuschalten ehe Sie loslegen. 
  
