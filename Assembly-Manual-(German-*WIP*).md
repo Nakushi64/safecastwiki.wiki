@@ -85,10 +85,10 @@ Diese Version der Anleitung enthält Veränderungen für die Hauptplatinenversio
 <img width="500" height="750" src="https://github.com/Safecast/bGeigieNanoKit/blob/master/nano%20manual%20named%20pics/manual%20update%20Aug%202018%20small%20JPEG%20selects/000-MainBoardReverseAnnotated1000px%5Bnew%5D.jpg">
 </p>
 <p align="center">
-Caption: Main Board (PCB) reverse side with board version number highlighted.
+Rückseite der Hauptplatine mit der hervorgehobenen Versionsnummer.
 </p>
 
-Overall, the assembly process is very similar previous versions, but the order of some assembly steps has been changed based on experience teaching the build. In addition, attention is called to components which may be slightly different than those in the original bGeigie nano kit.
+Im Allgemeinen ist der Montageprozess sehr ähnlich zu den vorherigen Versionen. Die Anordnung der jeweiligen Arbeitsschritten wurde jedoch verändert und nach unseren bisherigen Erfahrungen mit dem Lehrvorgang angepasst. Zusätzlich sollte den Komponenten, die sich geringfügig von denen des ursprünglichen bGeigie Nano Sets unterscheiden, besondere Beachtung geschenkt werden.
 
 ![](https://raw.github.com/safecast/bGeigieNanoKit/0fe74739db57eaff2645784c28dcb78e88a4b2f0/nano%20manual%20named%20pics/Pieter_frustrated.jpg)
 
